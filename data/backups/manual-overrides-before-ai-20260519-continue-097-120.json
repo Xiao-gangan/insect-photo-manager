@@ -1,0 +1,1664 @@
+{
+  "20200101_蛇_001": {
+    "commonName": "蛇",
+    "scientificName": "",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定",
+    "location": "",
+    "notes": "",
+    "isFeatured": false
+  },
+  "20200101_蛇_002": {
+    "commonName": "玉米蛇",
+    "scientificName": "",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定",
+    "location": "",
+    "notes": "",
+    "isFeatured": false
+  },
+  "20200101_蛇_003": {
+    "commonName": "玉米蛇",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_005": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_006": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_007": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_008": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_010": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_011": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_012": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_013": {
+    "commonName": "黑翅土白蚁",
+    "branch": "arthropods",
+    "coarseCategory": "白蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "蜚蠊目",
+      "等翅下目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_白蚁_009": {
+    "identificationStatus": "已鉴定"
+  },
+  "20260504_蛇_001": {
+    "commonName": "兰纳竹叶青",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260504_蛇_002": {
+    "commonName": "兰纳竹叶青",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260504_蛇_003": {
+    "commonName": "兰纳竹叶青",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260504_蛇_004": {
+    "commonName": "兰纳竹叶青",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260504_蛇_009": {
+    "commonName": "兰纳竹叶青",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_未分类_001": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：画面较暗，未见清晰生物主体。"
+  },
+  "20260503_未分类_002": {
+    "commonName": "疑似胡蜂",
+    "scientificName": "Vespidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：黑黄相间蜂类，疑似胡蜂科，建议人工复核。"
+  },
+  "20260503_未分类_003": {
+    "commonName": "疑似胡蜂",
+    "scientificName": "Vespidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：黑黄相间蜂类，疑似胡蜂科，建议人工复核。"
+  },
+  "20260503_未分类_004": {
+    "commonName": "疑似睡莲属植物",
+    "scientificName": "Nymphaea sp.",
+    "coarseCategory": "植物",
+    "branch": "plants",
+    "taxonPath": [
+      "植物界 Plantae",
+      "被子植物 Angiosperms",
+      "待鉴定"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：主体为水生植物/花，暂不归入动物分类树。"
+  },
+  "20260503_未分类_005": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：未见足够清晰的生物主体，建议人工复核。"
+  },
+  "20260503_未分类_006": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：未见足够清晰的生物主体，建议人工复核。"
+  },
+  "20260503_未分类_007": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：未见足够清晰的生物主体，建议人工复核。"
+  },
+  "20260503_未分类_008": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：未见足够清晰的生物主体，建议人工复核。"
+  },
+  "20260503_未分类_009": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：未见足够清晰的生物主体，建议人工复核。"
+  },
+  "20260503_未分类_010": {
+    "commonName": "疑似木槿属植物",
+    "scientificName": "Hibiscus sp.",
+    "coarseCategory": "植物",
+    "branch": "plants",
+    "taxonPath": [
+      "植物界 Plantae",
+      "被子植物 Angiosperms",
+      "待鉴定"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：主体像木槿属花朵，暂不归入动物分类树。"
+  },
+  "20260503_未分类_011": {
+    "commonName": "疑似小型半翅目昆虫",
+    "scientificName": "Hemiptera sp.",
+    "coarseCategory": "半翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "半翅目 Hemiptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：小型昆虫，疑似半翅目，细节不足以继续细分。"
+  },
+  "20260503_未分类_012": {
+    "commonName": "疑似小型半翅目昆虫",
+    "scientificName": "Hemiptera sp.",
+    "coarseCategory": "半翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "半翅目 Hemiptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：小型昆虫，疑似半翅目，细节不足以继续细分。"
+  },
+  "20260503_未分类_013": {
+    "commonName": "主体不清",
+    "scientificName": "",
+    "coarseCategory": "未分类",
+    "branch": "uncategorized",
+    "taxonPath": [
+      "动物界 Animalia",
+      "待分类"
+    ],
+    "identificationStatus": "待鉴定",
+    "notes": "AI识别草稿：未见足够清晰的生物主体，建议人工复核。"
+  },
+  "20260503_未分类_014": {
+    "commonName": "疑似圆网蛛",
+    "scientificName": "Araneae sp.",
+    "coarseCategory": "蜘蛛",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "蛛形纲 Arachnida",
+      "蜘蛛目 Araneae"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：疑似蜘蛛目，可能接近圆网蛛类；需人工复核。"
+  },
+  "20260503_未分类_015": {
+    "commonName": "疑似长脚蛛类",
+    "scientificName": "Tetragnathidae sp.",
+    "coarseCategory": "蜘蛛",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "蛛形纲 Arachnida",
+      "蜘蛛目 Araneae"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：疑似长脚蛛/长颚蛛类，建议只保守记录到蜘蛛目或科。"
+  },
+  "20260503_未分类_016": {
+    "commonName": "疑似蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：疑似蚁科，主体较小，建议复核。"
+  },
+  "20260503_未分类_017": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_018": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_019": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_020": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_021": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_022": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_023": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_024": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：可粗分为蚁科，暂不细分属种。"
+  },
+  "20260503_未分类_025": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_026": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_027": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_028": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_029": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_030": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_031": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_032": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_033": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_034": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_035": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_036": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：干叶/地面附近黑色蚂蚁，可粗分为蚁科。"
+  },
+  "20260503_未分类_037": {
+    "commonName": "蝉蜕",
+    "scientificName": "Cicadoidea sp. exuvia",
+    "coarseCategory": "半翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "半翅目 Hemiptera",
+      "蝉总科 Cicadoidea"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：画面为蝉类若虫蜕壳，不是成虫。"
+  },
+  "20260503_未分类_038": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：湿石面上的小型黑色蚂蚁，暂不细分。"
+  },
+  "20260503_未分类_039": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：湿石面上的小型黑色蚂蚁，暂不细分。"
+  },
+  "20260503_未分类_040": {
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera",
+      "蚁科 Formicidae"
+    ],
+    "identificationStatus": "粗分类",
+    "notes": "AI识别草稿：湿石面上的小型黑色蚂蚁，暂不细分。"
+  },
+  "20260503_未分类_041": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_042": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_043": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_044": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_045": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_046": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_047": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_048": {
+    "commonName": "疑似寄生蜂",
+    "scientificName": "Hymenoptera sp.",
+    "coarseCategory": "膜翅目",
+    "branch": "arthropods",
+    "taxonPath": [
+      "动物界 Animalia",
+      "节肢动物门 Arthropoda",
+      "昆虫纲 Insecta",
+      "膜翅目 Hymenoptera"
+    ],
+    "identificationStatus": "疑似",
+    "notes": "AI识别草稿：橙黑色有翅膜翅目蜂类，外观接近寄生蜂类；暂不细分到科。"
+  },
+  "20260503_未分类_049": {
+    "location": "",
+    "notes": "接触表粗看为红黑色蜂类，可能携带猎物；需后续看原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似蜂类",
+    "scientificName": "Hymenoptera sp.",
+    "branch": "insects",
+    "coarseCategory": "蜂类",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_050": {
+    "location": "",
+    "notes": "接触表粗看为红黑色蜂类，可能与上一张同一对象；需后续确认。",
+    "isFeatured": false,
+    "commonName": "疑似蜂类",
+    "scientificName": "Hymenoptera sp.",
+    "branch": "insects",
+    "coarseCategory": "蜂类",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_051": {
+    "location": "",
+    "notes": "画面较暗，仅按长足轮廓粗分。",
+    "isFeatured": false,
+    "commonName": "疑似长脚蛛类",
+    "scientificName": "Tetragnathidae sp.",
+    "branch": "arachnids",
+    "coarseCategory": "蜘蛛",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "蛛形纲",
+      "蜘蛛目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_052": {
+    "location": "",
+    "notes": "黑色细长昆虫，接触表仅能保守归到膜翅目附近。",
+    "isFeatured": false,
+    "commonName": "疑似蜂类",
+    "scientificName": "Hymenoptera sp.",
+    "branch": "insects",
+    "coarseCategory": "蜂类",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_053": {
+    "location": "",
+    "notes": "画面中主体较小或不清，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_054": {
+    "location": "",
+    "notes": "画面中主体较小，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_055": {
+    "location": "",
+    "notes": "体型和姿态疑似跳蛛，需原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似跳蛛",
+    "scientificName": "Salticidae sp.",
+    "branch": "arachnids",
+    "coarseCategory": "蜘蛛",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "蛛形纲",
+      "蜘蛛目",
+      "跳蛛科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_056": {
+    "location": "",
+    "notes": "体型和姿态疑似跳蛛，需原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似跳蛛",
+    "scientificName": "Salticidae sp.",
+    "branch": "arachnids",
+    "coarseCategory": "蜘蛛",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "蛛形纲",
+      "蜘蛛目",
+      "跳蛛科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_057": {
+    "location": "",
+    "notes": "体型和姿态疑似跳蛛，需原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似跳蛛",
+    "scientificName": "Salticidae sp.",
+    "branch": "arachnids",
+    "coarseCategory": "蜘蛛",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "蛛形纲",
+      "蜘蛛目",
+      "跳蛛科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_058": {
+    "location": "",
+    "notes": "红黑色小型昆虫，接触表仅能保守归到膜翅目附近。",
+    "isFeatured": false,
+    "commonName": "疑似蜂类",
+    "scientificName": "Hymenoptera sp.",
+    "branch": "insects",
+    "coarseCategory": "蜂类",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_059": {
+    "location": "",
+    "notes": "盾形体态明显，粗分为椿象类。",
+    "isFeatured": false,
+    "commonName": "疑似椿象",
+    "scientificName": "Pentatomidae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蝽科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_060": {
+    "location": "",
+    "notes": "盾形体态明显，可能与相邻照片同一对象。",
+    "isFeatured": false,
+    "commonName": "疑似椿象",
+    "scientificName": "Pentatomidae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蝽科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_061": {
+    "location": "",
+    "notes": "盾形体态明显，可能与相邻照片同一对象。",
+    "isFeatured": false,
+    "commonName": "疑似椿象",
+    "scientificName": "Pentatomidae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蝽科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_062": {
+    "location": "",
+    "notes": "画面过暗，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_063": {
+    "location": "",
+    "notes": "盾形体态明显，可能与059-061为同类或同一对象。",
+    "isFeatured": false,
+    "commonName": "疑似椿象",
+    "scientificName": "Pentatomidae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蝽科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_064": {
+    "location": "",
+    "notes": "非微距目标，但作为照片记录保留。",
+    "isFeatured": false,
+    "commonName": "家犬",
+    "scientificName": "Canis lupus familiaris",
+    "branch": "vertebrates",
+    "coarseCategory": "哺乳动物",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "哺乳纲",
+      "食肉目",
+      "犬科"
+    ],
+    "identificationStatus": "已鉴定"
+  },
+  "20260503_未分类_065": {
+    "location": "",
+    "notes": "植物和地表环境为主，暂未见清晰动物主体。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_066": {
+    "location": "",
+    "notes": "植物叶片遮挡，主体不清。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_067": {
+    "location": "",
+    "notes": "叶片间有深色小型蛛形主体，需原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似蜘蛛",
+    "scientificName": "Araneae sp.",
+    "branch": "arachnids",
+    "coarseCategory": "蜘蛛",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "蛛形纲",
+      "蜘蛛目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_068": {
+    "location": "",
+    "notes": "画面较暗，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_069": {
+    "location": "",
+    "notes": "画面较暗，主体不清。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_070": {
+    "location": "",
+    "notes": "红色半翅目昆虫，科级判断需后续确认。",
+    "isFeatured": false,
+    "commonName": "疑似红蝽",
+    "scientificName": "Pyrrhocoridae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "红蝽科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_071": {
+    "location": "",
+    "notes": "红色半翅目昆虫，可能与上一张同一对象。",
+    "isFeatured": false,
+    "commonName": "疑似红蝽",
+    "scientificName": "Pyrrhocoridae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "红蝽科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_072": {
+    "location": "",
+    "notes": "画面右下方可见细长分节动物，暂按马陆类粗分。",
+    "isFeatured": false,
+    "commonName": "疑似马陆",
+    "scientificName": "Diplopoda sp.",
+    "branch": "arthropods",
+    "coarseCategory": "多足类",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "多足亚门",
+      "倍足纲"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_073": {
+    "location": "",
+    "notes": "石面上的小型蚂蚁，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  },
+  "20260503_未分类_074": {
+    "location": "",
+    "notes": "石面上的小型蚂蚁，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  },
+  "20260503_未分类_075": {
+    "location": "",
+    "notes": "石面上的小型蚂蚁，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  },
+  "20260503_未分类_076": {
+    "location": "",
+    "notes": "石面上的小型蚂蚁，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  },
+  "20260503_未分类_077": {
+    "location": "",
+    "notes": "叶片嫩梢上可见成群小型半翅目昆虫，并伴随蚂蚁活动；先按蚜虫群落粗分。",
+    "isFeatured": false,
+    "commonName": "疑似蚜虫群落",
+    "scientificName": "Aphididae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蚜科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_078": {
+    "location": "",
+    "notes": "叶片嫩梢上可见成群小型半翅目昆虫，并伴随蚂蚁活动；先按蚜虫群落粗分。",
+    "isFeatured": false,
+    "commonName": "疑似蚜虫群落",
+    "scientificName": "Aphididae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蚜科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_079": {
+    "location": "",
+    "notes": "叶片嫩梢上可见成群小型半翅目昆虫，并伴随蚂蚁活动；先按蚜虫群落粗分。",
+    "isFeatured": false,
+    "commonName": "疑似蚜虫群落",
+    "scientificName": "Aphididae sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目",
+      "蚜科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_080": {
+    "location": "",
+    "notes": "叶片上主体很小，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_081": {
+    "location": "",
+    "notes": "叶面小型斑驳个体，可能为甲虫幼虫或相关阶段，需原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似甲虫幼虫",
+    "scientificName": "Coleoptera sp.",
+    "branch": "insects",
+    "coarseCategory": "甲虫",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "鞘翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_082": {
+    "location": "",
+    "notes": "画面较暗，主体不清。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_083": {
+    "location": "",
+    "notes": "叶面可见长触角刺吸式昆虫轮廓，先按半翅目粗分。",
+    "isFeatured": false,
+    "commonName": "疑似半翅目昆虫",
+    "scientificName": "Hemiptera sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_084": {
+    "location": "",
+    "notes": "叶面可见长触角刺吸式昆虫轮廓，先按半翅目粗分。",
+    "isFeatured": false,
+    "commonName": "疑似半翅目昆虫",
+    "scientificName": "Hemiptera sp.",
+    "branch": "insects",
+    "coarseCategory": "半翅目",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "半翅目"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_085": {
+    "location": "",
+    "notes": "画面较暗，主体轮廓不足，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_086": {
+    "location": "",
+    "notes": "画面较暗，主体轮廓不足，暂不识别。",
+    "isFeatured": false,
+    "commonName": "主体不清",
+    "scientificName": "",
+    "branch": "uncategorized",
+    "coarseCategory": "未分类",
+    "taxonPath": [
+      "待鉴定"
+    ],
+    "identificationStatus": "待鉴定"
+  },
+  "20260503_未分类_087": {
+    "location": "",
+    "notes": "叶面小型圆甲虫状个体，可能为瓢虫类；需放大原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似瓢虫",
+    "scientificName": "Coccinellidae sp.",
+    "branch": "insects",
+    "coarseCategory": "甲虫",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "鞘翅目",
+      "瓢虫科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_088": {
+    "location": "",
+    "notes": "叶面小型圆甲虫状个体，可能为瓢虫类；需放大原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似瓢虫",
+    "scientificName": "Coccinellidae sp.",
+    "branch": "insects",
+    "coarseCategory": "甲虫",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "鞘翅目",
+      "瓢虫科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_089": {
+    "location": "",
+    "notes": "叶面小型圆甲虫状个体，可能为瓢虫类；需放大原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似瓢虫",
+    "scientificName": "Coccinellidae sp.",
+    "branch": "insects",
+    "coarseCategory": "甲虫",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "鞘翅目",
+      "瓢虫科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_090": {
+    "location": "",
+    "notes": "叶面小型圆甲虫状个体，可能为瓢虫类；需放大原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似瓢虫",
+    "scientificName": "Coccinellidae sp.",
+    "branch": "insects",
+    "coarseCategory": "甲虫",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "鞘翅目",
+      "瓢虫科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_091": {
+    "location": "",
+    "notes": "叶面小型圆甲虫状个体，可能为瓢虫类；需放大原图确认。",
+    "isFeatured": false,
+    "commonName": "疑似瓢虫",
+    "scientificName": "Coccinellidae sp.",
+    "branch": "insects",
+    "coarseCategory": "甲虫",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "鞘翅目",
+      "瓢虫科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_092": {
+    "location": "",
+    "notes": "叶片上有小型蚂蚁活动，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  },
+  "20260503_未分类_093": {
+    "location": "",
+    "notes": "叶面黑色蚁形个体，先按蚂蚁处理；若后续放大发现为拟态蛛再改。",
+    "isFeatured": false,
+    "commonName": "疑似蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_094": {
+    "location": "",
+    "notes": "叶面黑色蚁形个体，先按蚂蚁处理；若后续放大发现为拟态蛛再改。",
+    "isFeatured": false,
+    "commonName": "疑似蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "疑似"
+  },
+  "20260503_未分类_095": {
+    "location": "",
+    "notes": "地面多只小型蚂蚁，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  },
+  "20260503_未分类_096": {
+    "location": "",
+    "notes": "地面多只小型蚂蚁，先按蚁科粗分。",
+    "isFeatured": false,
+    "commonName": "蚂蚁",
+    "scientificName": "Formicidae sp.",
+    "branch": "insects",
+    "coarseCategory": "蚂蚁",
+    "taxonPath": [
+      "动物界",
+      "节肢动物门",
+      "昆虫纲",
+      "膜翅目",
+      "蚁科"
+    ],
+    "identificationStatus": "粗分类"
+  }
+}

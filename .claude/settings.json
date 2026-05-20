@@ -1,0 +1,66 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit",
+      "Write",
+      "Bash(npm.cmd *)",
+      "Bash(npm *)",
+      "Bash(npx.cmd *)",
+      "Bash(npx *)",
+      "Bash(git *)",
+      "Bash(node *)",
+      "Bash(ls *)",
+      "Bash(dir *)",
+      "Bash(echo *)",
+      "Bash(mkdir *)",
+      "Bash(wc *)",
+      "Bash(cd *)",
+      "Bash(tsc *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(Get-ChildItem *)",
+      "Bash(Get-Content *)",
+      "Bash(Set-Content *)",
+      "Bash(Copy-Item *)",
+      "Bash(New-Item *)",
+      "Bash(mv *)",
+      "Bash(ren *)",
+      "Bash(powershell -Command *)",
+      "Bash(powershell -NoProfile *)",
+      "Bash(robocopy *)"
+    ],
+    "deny": [
+      "Bash(shutdown *)",
+      "Bash(format *)",
+      "Bash(diskpart *)",
+      "Bash(reg add *)",
+      "Bash(reg delete *)",
+      "Bash(reg *)",
+      "Bash(rmdir /s *)",
+      "Bash(rd /s *)",
+      "Bash(del /f /s *)",
+      "Bash(del /q /s *)",
+      "Bash(del /s *)"
+    ],
+    "ask": [
+      "Bash(Remove-Item *)",
+      "Bash(rm *)",
+      "Bash(del *)",
+      "Bash(rmdir *)",
+      "Bash(rd *)",
+      "Edit(C:\\Windows\\*)",
+      "Edit(C:\\Program Files\\*)",
+      "Edit(C:\\ProgramData\\*)",
+      "Write(C:\\Windows\\*)",
+      "Write(C:\\Program Files\\*)",
+      "Write(C:\\ProgramData\\*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\25316\\.claude",
+      "C:\\Users\\25316\\AppData\\Local\\Temp",
+      "C:\\Users\\25316\\Desktop",
+      "C:\\Users\\25316\\Documents"
+    ],
+    "defaultMode": "acceptEdits"
+  }
+}

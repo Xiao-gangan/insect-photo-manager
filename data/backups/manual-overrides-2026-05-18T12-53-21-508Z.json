@@ -1,0 +1,36 @@
+{
+  "20200101_蛇_001": {
+    "commonName": "蛇",
+    "scientificName": "",
+    "branch": "reptiles",
+    "coarseCategory": "蛇",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蛇亚目"
+    ],
+    "identificationStatus": "已鉴定",
+    "location": "",
+    "notes": "",
+    "isFeatured": false
+  },
+  "20200101_蛇_002": {
+    "commonName": "蛇",
+    "scientificName": "",
+    "branch": "reptiles",
+    "coarseCategory": "蜥蜴",
+    "taxonPath": [
+      "动物界",
+      "脊索动物门",
+      "爬行纲",
+      "有鳞目",
+      "蜥蜴类"
+    ],
+    "identificationStatus": "粗分类",
+    "location": "",
+    "notes": "",
+    "isFeatured": false
+  }
+}

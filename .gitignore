@@ -1,0 +1,9 @@
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Generated local photo derivatives.
+library/
+
+# Generated from the local source library; regenerate with npm run generate:library.
+data/photo-index.json
